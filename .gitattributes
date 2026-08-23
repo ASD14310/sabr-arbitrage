@@ -1,0 +1,7 @@
+# Normalise line endings: LF in the repo, native in the working copy.
+# Without this, Windows checkouts introduce CRLF churn in every diff.
+* text=auto eol=lf
+
+# Binary assets - never touch these.
+*.png binary
+*.pdf binary
